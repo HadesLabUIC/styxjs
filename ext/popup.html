@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style>
+		body {background: rgb(2,0,36); font-family: nunito,roboto,proxima-nova,"proxima nova",sans-serif; color: rgb(199, 216, 212);}
+		body {background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(0,0,0,1) 1%, rgba(79,108,113,1) 100%); }
+		.title {
+			color: rgb(199, 216, 212);
+			text-align: center;
+		}
+		.plugins {
+			color: rgb(199, 216, 212);
+			font-weight: 800;
+		}
+
+		.button-24 {
+		  background: #FF4742;
+		  border: 1px solid #FF4742;
+		  border-radius: 12px;
+		  box-shadow: rgba(0, 0, 0, 0.1) 1px 2px 4px;
+		  box-sizing: border-box;
+		  color: #FFFFFF;
+		  cursor: pointer;
+		  display: inline-block;
+		  font-family: nunito,roboto,proxima-nova,"proxima nova",sans-serif;
+		  font-size: 11px;
+		  font-weight: 800;
+		  line-height: 2px;
+		  min-height: 2px;
+		  outline: 0;
+		  padding: 12px 14px;
+		  text-align: center;
+		  text-rendering: geometricprecision;
+		  text-transform: none;
+		  user-select: none;
+		  -webkit-user-select: none;
+		  touch-action: manipulation;
+		  vertical-align: middle;
+		}
+
+		.button-24:hover,
+		.button-24:active {
+		  background-color: initial;
+		  background-position: 0 0;
+		  color: #FF4742;
+		}
+
+		.button-24:active {
+		  opacity: .5;
+		}
+	</style>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>StyxJS</title>
+</head>
+<body>
+	<h3 class="title">&lt; StyxJS /&gt;</h3>
+	
+	<label for="plugins" class="plugins">Plugins:</label>
+	<select id="plugins">
+		  <option selected value> -- select a plugin -- </option>
+	</select>
+
+	<br>
+	<br>
+	<input type="button" name="clearCache" id="clearCache" value="Clear cache" class="button-24" role="button"><br><br>
+
+	<script src="popup.js"></script>
+</body>
+</html>

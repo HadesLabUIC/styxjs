@@ -1,0 +1,12 @@
+{
+	"plugin" : "cookies",
+	"rewrites" : {
+		"global_entry" : "",
+		"global_exit" : "",
+		"func_entry" : "",
+		"func_exit" : ""
+	},
+	"pageScripts" : ["cookie.js"],
+	"filters" : {
+	}
+}

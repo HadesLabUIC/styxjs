@@ -1,0 +1,36 @@
+{
+	"name": "StyxJS",
+	"version": "1.0",
+	"description": "Robust 3rd party script attribution and instrumentation",
+	"manifest_version": 2,
+	"key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5Mntu/oc8NLLN6ZHGQpeOYC42ALMfIyyjSCV397rtE/JoJWBbRIzmLxnTZiVIsVrEHHjaR+lCsPxvhPcIV4fPrIdvPrSGp2Jt6UQN33XyQo8geymXu2Ow+VP3aROZM/EbYXyaZpbedwdN0+3rVAIqgw1ec62S9QSIHYeEZVsh27+m3JZotjk9rRmdY1/oxzPt+n5Sk8e337oFYhuz4uPDONHETY14WLi0yvzp/TNb8Gn31+/kTJ1wjifSWFXOYE0kROctlphyCLfxPw45cqa/lNxF7Pk6o9aBTo2Zp1wNsx2vQHqil8qBOUl2ZpZ5RxGkeXC8HkFgXlEdKS3Gl/O9wIDAQAB",
+	"permissions": [
+		"<all_urls>",
+		"storage",
+		"unlimitedStorage",
+		"management",
+		"webRequest",
+		"webRequestBlocking"
+	],
+	"background": {
+		"scripts": [
+			"background.js"
+		],
+		"persistent": true
+	},
+	"browser_action" : {
+		"default_popup" : "popup.html"
+	},
+	"content_scripts": [
+		{
+			"matches": ["<all_urls>"],
+			"run_at": "document_start",
+			"all_frames": true,
+			"match_about_blank": true,
+			"js": ["content.js"]
+		}
+	],
+	"web_accessible_resources" : [
+		"pageScripts/*"
+	]
+}
